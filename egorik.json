@@ -1,0 +1,15 @@
+{
+  "name": "egorik",
+  "symbol": "EGOR",
+  "description": "egorik solana token",
+  "image": "https://e1.pngegg.com/pngimages/764/348/png-clipart-breaking-bad-flurry-tv-icon-set-breakingbad-thumbnail.png",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://e1.pngegg.com/pngimages/764/348/png-clipart-breaking-bad-flurry-tv-icon-set-breakingbad-thumbnail.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
